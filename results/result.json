@@ -1,0 +1,17 @@
+{
+ "name": "sslb_vip",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "probe not below random-init error",
+ "metric": "clip-probe test MSE (speed, yaw rate; std units)",
+ "value": 0.6658,
+ "chance": 0.6285,
+ "first10_loss": 0.93327,
+ "last10_loss": 0.64754,
+ "gpu_h": 0.04,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 15:37",
+ "notes": "VIP (Ma et al. 2023): value-implicit pre-training - V(o; g) = -||phi(o) - phi(g)||, goal = the last clip of a 24-frame window; loss (1 - gamma) E[-V(o_0; g)] + log E exp(-(r + gamma V(o_t+1; g) - V(o_t; g))), r = -1, gamma 0.98; 4000 steps x 32 clips; probe 1333 / 640 clips; seed 777"
+}
